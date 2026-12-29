@@ -1,6 +1,8 @@
 # sap-patch-guard
 
-![sap-patch-guard](assets/readme-banner.png)
+![Actual report preview from the documented fictional example](assets/readme-banner.png)
+
+*Rendered from the included fictional sample report, not a live customer landscape or operational approval.*
 
 Offline **SAP Security Patch Day applicability, ageing and evidence tracker** for BASIS teams.
 
