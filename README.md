@@ -1,5 +1,7 @@
 # sap-patch-guard
 
+![sap-patch-guard](assets/readme-banner.png)
+
 Offline **SAP Security Patch Day applicability, ageing and evidence tracker** for BASIS teams.
 
 Every second Tuesday, SAP publishes security notes. Someone then has to read each note
