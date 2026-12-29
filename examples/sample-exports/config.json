@@ -1,0 +1,7 @@
+{
+  "sla": {
+    "days": { "HotNews": 14, "High": 30, "Medium": 90, "Low": 180 },
+    "environmentMultipliers": { "DEV": 0.5, "QAS": 0.75, "PRD": 1 }
+  },
+  "componentMapping": {}
+}

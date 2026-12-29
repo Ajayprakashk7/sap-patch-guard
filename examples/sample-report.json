@@ -1,0 +1,1320 @@
+{
+  "tool": "sap-patch-guard",
+  "version": "1.0.0",
+  "asOf": "2026-12-30",
+  "nextPatchDay": "2027-01-12",
+  "daysToNextPatchDay": 13,
+  "verdict": "SLA-BREACHED",
+  "summary": {
+    "notes": 8,
+    "systems": 3,
+    "assessments": 24,
+    "applies": 18,
+    "notApplicable": 5,
+    "unknown": 1,
+    "closed": 6,
+    "open": 6,
+    "partly": 2,
+    "updateAvailable": 1,
+    "superseded": 3,
+    "overdue": 3,
+    "byPriorityOpen": {
+      "HotNews": 1,
+      "High": 4,
+      "Medium": 2,
+      "Low": 2
+    },
+    "bySystemOpen": {
+      "SID-003": 5,
+      "SID-001": 2,
+      "SID-002": 2
+    }
+  },
+  "worklist": [
+    {
+      "note": "9000001",
+      "title": "[FICTIONAL] TLS handshake hardening",
+      "priority": "HotNews",
+      "cvss": 9.8,
+      "noteType": "ABAP correction",
+      "cves": [
+        "CVE-2026-00000"
+      ],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch 0..25",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 14,
+      "breachDate": "2026-12-22",
+      "daysToBreach": -8,
+      "overdue": true,
+      "batch": "SAP_BASIS",
+      "action": "Implement note 9000001 in SID-003 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000002",
+      "title": "[FICTIONAL] Kernel memory handling fix",
+      "priority": "High",
+      "cvss": 8.1,
+      "noteType": "kernel",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "KERNEL 793 SP/patch 50 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "KERNEL",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 KERNEL release 793 SP/patch 50",
+          "affected": "KERNEL release 793..793 SP/patch 0..80",
+          "result": "IN — release 793 SP/patch 50 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 50,
+      "slaDays": 30,
+      "breachDate": "2026-12-10",
+      "daysToBreach": -20,
+      "overdue": true,
+      "batch": "KERNEL",
+      "action": "Plan a kernel patch for SID-003 to a fixed level under change control; confirm exact fixed patch in the full note."
+    },
+    {
+      "note": "9000006",
+      "title": "[FICTIONAL] Gateway check revised",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0010 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_BASIS release 757 SP/patch 0010",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0010 is inside the affected range"
+        }
+      ],
+      "status": "UPDATE-AVAILABLE",
+      "implementedEvidence": "implemented on 2026-12-11 via TR-006 (note version 1)",
+      "ageDays": 22,
+      "slaDays": 15,
+      "breachDate": "2026-12-23",
+      "daysToBreach": -7,
+      "overdue": true,
+      "batch": "SAP_BASIS",
+      "action": "Re-implement note 9000006 version 2 via SNOTE under change control (implemented version 1); retest DEV -> QAS -> PRD."
+    },
+    {
+      "note": "9000006",
+      "title": "[FICTIONAL] Gateway check revised",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_BASIS release 757 SP/patch 0008",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 23,
+      "breachDate": "2026-12-31",
+      "daysToBreach": 1,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Implement note 9000006 in SID-002 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000006",
+      "title": "[FICTIONAL] Gateway check revised",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 30,
+      "breachDate": "2027-01-07",
+      "daysToBreach": 8,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Implement note 9000006 in SID-003 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000008",
+      "title": "[FICTIONAL] Manual profile parameter hardening",
+      "priority": "Medium",
+      "cvss": 6.5,
+      "noteType": "manual",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "PARTLY-IMPLEMENTED",
+      "implementedEvidence": "partly implemented on 2026-12-01 via TR-009 (note version 1)",
+      "ageDays": 50,
+      "slaDays": 90,
+      "breachDate": "2027-02-08",
+      "daysToBreach": 40,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Complete the remaining manual/correction steps for note 9000008 in SID-003; confirm in the full note, then record evidence."
+    },
+    {
+      "note": "9000003",
+      "title": "[FICTIONAL] FI posting authorisation check",
+      "priority": "Medium",
+      "cvss": 5.4,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_FIN 756 SP/patch 0015 is in the affected range",
+      "proof": [
+        {
+          "check": "component mapping",
+          "inventory": "SID-003",
+          "affected": "FI-GL",
+          "result": "application component FI-GL mapped via prefix FI -> SAP_FIN"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_FIN release 756 SP/patch 0015",
+          "affected": "SAP_FIN release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0015 is inside the affected range"
+        }
+      ],
+      "status": "PARTLY-IMPLEMENTED",
+      "implementedEvidence": "partly implemented on 2026-12-20 via TR-005 (note version 1)",
+      "ageDays": 22,
+      "slaDays": 90,
+      "breachDate": "2027-03-08",
+      "daysToBreach": 68,
+      "overdue": false,
+      "batch": "SAP_FIN",
+      "action": "Complete the remaining manual/correction steps for note 9000003 in SID-003; confirm in the full note, then record evidence."
+    },
+    {
+      "note": "9000004",
+      "title": "[FICTIONAL] UI rendering sanitisation",
+      "priority": "Low",
+      "cvss": 3.1,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_UI 758 SP/patch 0005 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_UI",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_UI release 758 SP/patch 0005",
+          "affected": "SAP_UI release 754..758 SP/patch …..…",
+          "result": "IN — release 758 SP/patch 0005 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 90,
+      "breachDate": "2027-03-08",
+      "daysToBreach": 68,
+      "overdue": false,
+      "batch": "SAP_UI",
+      "action": "Implement note 9000004 in SID-001 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000004",
+      "title": "[FICTIONAL] UI rendering sanitisation",
+      "priority": "Low",
+      "cvss": 3.1,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_UI 758 SP/patch 0005 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_UI",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_UI release 758 SP/patch 0005",
+          "affected": "SAP_UI release 754..758 SP/patch …..…",
+          "result": "IN — release 758 SP/patch 0005 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 135,
+      "breachDate": "2027-04-22",
+      "daysToBreach": 113,
+      "overdue": false,
+      "batch": "SAP_UI",
+      "action": "Implement note 9000004 in SID-002 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000004",
+      "title": "[FICTIONAL] UI rendering sanitisation",
+      "priority": "Low",
+      "cvss": 3.1,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "UNKNOWN",
+      "applicabilityReason": "insufficient version evidence — export the missing component/kernel level; never guessed",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_UI",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_UI release (empty) SP/patch 0003",
+          "affected": "SAP_UI release 754..758 SP/patch …..…",
+          "result": "UNKNOWN — inventory release \"(empty)\" is missing/unparseable"
+        }
+      ],
+      "status": "UNKNOWN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_UI",
+      "action": "Export the missing component/kernel level for this SID and re-run; do not assume either way."
+    }
+  ],
+  "assessments": [
+    {
+      "note": "9000001",
+      "title": "[FICTIONAL] TLS handshake hardening",
+      "priority": "HotNews",
+      "cvss": 9.8,
+      "noteType": "ABAP correction",
+      "cves": [
+        "CVE-2026-00000"
+      ],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0010 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_BASIS release 757 SP/patch 0010",
+          "affected": "SAP_BASIS release 750..757 SP/patch 0..25",
+          "result": "IN — release 757 SP/patch 0010 is inside the affected range"
+        }
+      ],
+      "status": "CLOSED",
+      "implementedEvidence": "implemented on 2026-12-10 via TR-001 (note version 1)",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Closed with implemented evidence; retain for audit."
+    },
+    {
+      "note": "9000001",
+      "title": "[FICTIONAL] TLS handshake hardening",
+      "priority": "HotNews",
+      "cvss": 9.8,
+      "noteType": "ABAP correction",
+      "cves": [
+        "CVE-2026-00000"
+      ],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_BASIS release 757 SP/patch 0008",
+          "affected": "SAP_BASIS release 750..757 SP/patch 0..25",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "CLOSED",
+      "implementedEvidence": "implemented on 2026-12-15 via TR-002 (note version 1)",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Closed with implemented evidence; retain for audit."
+    },
+    {
+      "note": "9000001",
+      "title": "[FICTIONAL] TLS handshake hardening",
+      "priority": "HotNews",
+      "cvss": 9.8,
+      "noteType": "ABAP correction",
+      "cves": [
+        "CVE-2026-00000"
+      ],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch 0..25",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 14,
+      "breachDate": "2026-12-22",
+      "daysToBreach": -8,
+      "overdue": true,
+      "batch": "SAP_BASIS",
+      "action": "Implement note 9000001 in SID-003 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000002",
+      "title": "[FICTIONAL] Kernel memory handling fix",
+      "priority": "High",
+      "cvss": 8.1,
+      "noteType": "kernel",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "NOT-APPLICABLE",
+      "applicabilityReason": "installed component/release/SP is outside every affected range (see proof chain)",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "KERNEL",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 KERNEL release 793 SP/patch 100",
+          "affected": "KERNEL release 793..793 SP/patch 0..80",
+          "result": "OUT — SP/patch 100 is above affected-to 80 (fix already in SP)"
+        }
+      ],
+      "status": "NOT-APPLICABLE",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 50,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "KERNEL",
+      "action": "No action; retain proof chain as audit evidence."
+    },
+    {
+      "note": "9000002",
+      "title": "[FICTIONAL] Kernel memory handling fix",
+      "priority": "High",
+      "cvss": 8.1,
+      "noteType": "kernel",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "NOT-APPLICABLE",
+      "applicabilityReason": "installed component/release/SP is outside every affected range (see proof chain)",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "KERNEL",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 KERNEL release 793 SP/patch 100",
+          "affected": "KERNEL release 793..793 SP/patch 0..80",
+          "result": "OUT — SP/patch 100 is above affected-to 80 (fix already in SP)"
+        }
+      ],
+      "status": "NOT-APPLICABLE",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 50,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "KERNEL",
+      "action": "No action; retain proof chain as audit evidence."
+    },
+    {
+      "note": "9000002",
+      "title": "[FICTIONAL] Kernel memory handling fix",
+      "priority": "High",
+      "cvss": 8.1,
+      "noteType": "kernel",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "KERNEL 793 SP/patch 50 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "KERNEL",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 KERNEL release 793 SP/patch 50",
+          "affected": "KERNEL release 793..793 SP/patch 0..80",
+          "result": "IN — release 793 SP/patch 50 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 50,
+      "slaDays": 30,
+      "breachDate": "2026-12-10",
+      "daysToBreach": -20,
+      "overdue": true,
+      "batch": "KERNEL",
+      "action": "Plan a kernel patch for SID-003 to a fixed level under change control; confirm exact fixed patch in the full note."
+    },
+    {
+      "note": "9000003",
+      "title": "[FICTIONAL] FI posting authorisation check",
+      "priority": "Medium",
+      "cvss": 5.4,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_FIN 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component mapping",
+          "inventory": "SID-001",
+          "affected": "FI-GL",
+          "result": "application component FI-GL mapped via prefix FI -> SAP_FIN"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_FIN release 757 SP/patch 0008",
+          "affected": "SAP_FIN release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "CLOSED",
+      "implementedEvidence": "implemented on 2026-12-12 via TR-003 (note version 1)",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_FIN",
+      "action": "Closed with implemented evidence; retain for audit."
+    },
+    {
+      "note": "9000003",
+      "title": "[FICTIONAL] FI posting authorisation check",
+      "priority": "Medium",
+      "cvss": 5.4,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_FIN 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component mapping",
+          "inventory": "SID-002",
+          "affected": "FI-GL",
+          "result": "application component FI-GL mapped via prefix FI -> SAP_FIN"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_FIN release 757 SP/patch 0008",
+          "affected": "SAP_FIN release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "CLOSED",
+      "implementedEvidence": "implemented on 2026-12-16 via TR-004 (note version 1)",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_FIN",
+      "action": "Closed with implemented evidence; retain for audit."
+    },
+    {
+      "note": "9000003",
+      "title": "[FICTIONAL] FI posting authorisation check",
+      "priority": "Medium",
+      "cvss": 5.4,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_FIN 756 SP/patch 0015 is in the affected range",
+      "proof": [
+        {
+          "check": "component mapping",
+          "inventory": "SID-003",
+          "affected": "FI-GL",
+          "result": "application component FI-GL mapped via prefix FI -> SAP_FIN"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_FIN release 756 SP/patch 0015",
+          "affected": "SAP_FIN release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0015 is inside the affected range"
+        }
+      ],
+      "status": "PARTLY-IMPLEMENTED",
+      "implementedEvidence": "partly implemented on 2026-12-20 via TR-005 (note version 1)",
+      "ageDays": 22,
+      "slaDays": 90,
+      "breachDate": "2027-03-08",
+      "daysToBreach": 68,
+      "overdue": false,
+      "batch": "SAP_FIN",
+      "action": "Complete the remaining manual/correction steps for note 9000003 in SID-003; confirm in the full note, then record evidence."
+    },
+    {
+      "note": "9000004",
+      "title": "[FICTIONAL] UI rendering sanitisation",
+      "priority": "Low",
+      "cvss": 3.1,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_UI 758 SP/patch 0005 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_UI",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_UI release 758 SP/patch 0005",
+          "affected": "SAP_UI release 754..758 SP/patch …..…",
+          "result": "IN — release 758 SP/patch 0005 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 90,
+      "breachDate": "2027-03-08",
+      "daysToBreach": 68,
+      "overdue": false,
+      "batch": "SAP_UI",
+      "action": "Implement note 9000004 in SID-001 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000004",
+      "title": "[FICTIONAL] UI rendering sanitisation",
+      "priority": "Low",
+      "cvss": 3.1,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_UI 758 SP/patch 0005 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_UI",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_UI release 758 SP/patch 0005",
+          "affected": "SAP_UI release 754..758 SP/patch …..…",
+          "result": "IN — release 758 SP/patch 0005 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 135,
+      "breachDate": "2027-04-22",
+      "daysToBreach": 113,
+      "overdue": false,
+      "batch": "SAP_UI",
+      "action": "Implement note 9000004 in SID-002 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000004",
+      "title": "[FICTIONAL] UI rendering sanitisation",
+      "priority": "Low",
+      "cvss": 3.1,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "UNKNOWN",
+      "applicabilityReason": "insufficient version evidence — export the missing component/kernel level; never guessed",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_UI",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_UI release (empty) SP/patch 0003",
+          "affected": "SAP_UI release 754..758 SP/patch …..…",
+          "result": "UNKNOWN — inventory release \"(empty)\" is missing/unparseable"
+        }
+      ],
+      "status": "UNKNOWN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_UI",
+      "action": "Export the missing component/kernel level for this SID and re-run; do not assume either way."
+    },
+    {
+      "note": "9000005",
+      "title": "[FICTIONAL] Superseded gateway check",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0010 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_BASIS release 757 SP/patch 0010",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0010 is inside the affected range"
+        }
+      ],
+      "status": "SUPERSEDED",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 78,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Do not implement; assess successor note 9000006 instead."
+    },
+    {
+      "note": "9000005",
+      "title": "[FICTIONAL] Superseded gateway check",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_BASIS release 757 SP/patch 0008",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "SUPERSEDED",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 78,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Do not implement; assess successor note 9000006 instead."
+    },
+    {
+      "note": "9000005",
+      "title": "[FICTIONAL] Superseded gateway check",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "SUPERSEDED",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 78,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Do not implement; assess successor note 9000006 instead."
+    },
+    {
+      "note": "9000006",
+      "title": "[FICTIONAL] Gateway check revised",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0010 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_BASIS release 757 SP/patch 0010",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0010 is inside the affected range"
+        }
+      ],
+      "status": "UPDATE-AVAILABLE",
+      "implementedEvidence": "implemented on 2026-12-11 via TR-006 (note version 1)",
+      "ageDays": 22,
+      "slaDays": 15,
+      "breachDate": "2026-12-23",
+      "daysToBreach": -7,
+      "overdue": true,
+      "batch": "SAP_BASIS",
+      "action": "Re-implement note 9000006 version 2 via SNOTE under change control (implemented version 1); retest DEV -> QAS -> PRD."
+    },
+    {
+      "note": "9000006",
+      "title": "[FICTIONAL] Gateway check revised",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_BASIS release 757 SP/patch 0008",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 23,
+      "breachDate": "2026-12-31",
+      "daysToBreach": 1,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Implement note 9000006 in SID-002 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000006",
+      "title": "[FICTIONAL] Gateway check revised",
+      "priority": "High",
+      "cvss": 7.5,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "OPEN",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": 30,
+      "breachDate": "2027-01-07",
+      "daysToBreach": 8,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Implement note 9000006 in SID-003 via SNOTE under change control, DEV -> QAS -> PRD; confirm prerequisites in the full note."
+    },
+    {
+      "note": "9000007",
+      "title": "[FICTIONAL] HR infotype check",
+      "priority": "Medium",
+      "cvss": 6,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "NOT-APPLICABLE",
+      "applicabilityReason": "installed component/release/SP is outside every affected range (see proof chain)",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_HR",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "inventory presence",
+          "inventory": "SID-001: SAP_HR not installed",
+          "affected": "SAP_HR release 604..608 SP/patch …..…",
+          "result": "component absent from inventory"
+        }
+      ],
+      "status": "NOT-APPLICABLE",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_HR",
+      "action": "No action; retain proof chain as audit evidence."
+    },
+    {
+      "note": "9000007",
+      "title": "[FICTIONAL] HR infotype check",
+      "priority": "Medium",
+      "cvss": 6,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "NOT-APPLICABLE",
+      "applicabilityReason": "installed component/release/SP is outside every affected range (see proof chain)",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_HR",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "inventory presence",
+          "inventory": "SID-002: SAP_HR not installed",
+          "affected": "SAP_HR release 604..608 SP/patch …..…",
+          "result": "component absent from inventory"
+        }
+      ],
+      "status": "NOT-APPLICABLE",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_HR",
+      "action": "No action; retain proof chain as audit evidence."
+    },
+    {
+      "note": "9000007",
+      "title": "[FICTIONAL] HR infotype check",
+      "priority": "Medium",
+      "cvss": 6,
+      "noteType": "ABAP correction",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "NOT-APPLICABLE",
+      "applicabilityReason": "installed component/release/SP is outside every affected range (see proof chain)",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_HR",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "inventory presence",
+          "inventory": "SID-003: SAP_HR not installed",
+          "affected": "SAP_HR release 604..608 SP/patch …..…",
+          "result": "component absent from inventory"
+        }
+      ],
+      "status": "NOT-APPLICABLE",
+      "implementedEvidence": "no implemented record exported",
+      "ageDays": 22,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_HR",
+      "action": "No action; retain proof chain as audit evidence."
+    },
+    {
+      "note": "9000008",
+      "title": "[FICTIONAL] Manual profile parameter hardening",
+      "priority": "Medium",
+      "cvss": 6.5,
+      "noteType": "manual",
+      "cves": [],
+      "sid": "SID-001",
+      "environment": "DEV",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0010 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-001",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-001 SAP_BASIS release 757 SP/patch 0010",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0010 is inside the affected range"
+        }
+      ],
+      "status": "CLOSED",
+      "implementedEvidence": "implemented on 2026-11-20 via TR-007 (note version 1)",
+      "ageDays": 50,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Closed with implemented evidence; retain for audit."
+    },
+    {
+      "note": "9000008",
+      "title": "[FICTIONAL] Manual profile parameter hardening",
+      "priority": "Medium",
+      "cvss": 6.5,
+      "noteType": "manual",
+      "cves": [],
+      "sid": "SID-002",
+      "environment": "QAS",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 757 SP/patch 0008 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-002",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-002 SAP_BASIS release 757 SP/patch 0008",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 757 SP/patch 0008 is inside the affected range"
+        }
+      ],
+      "status": "CLOSED",
+      "implementedEvidence": "implemented on 2026-11-25 via TR-008 (note version 1)",
+      "ageDays": 50,
+      "slaDays": null,
+      "breachDate": "",
+      "daysToBreach": null,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Closed with implemented evidence; retain for audit."
+    },
+    {
+      "note": "9000008",
+      "title": "[FICTIONAL] Manual profile parameter hardening",
+      "priority": "Medium",
+      "cvss": 6.5,
+      "noteType": "manual",
+      "cves": [],
+      "sid": "SID-003",
+      "environment": "PRD",
+      "applicability": "APPLIES",
+      "applicabilityReason": "SAP_BASIS 756 SP/patch 0020 is in the affected range",
+      "proof": [
+        {
+          "check": "component source",
+          "inventory": "SID-003",
+          "affected": "SAP_BASIS",
+          "result": "explicit affected software component from note export"
+        },
+        {
+          "check": "version range",
+          "inventory": "SID-003 SAP_BASIS release 756 SP/patch 0020",
+          "affected": "SAP_BASIS release 750..757 SP/patch …..…",
+          "result": "IN — release 756 SP/patch 0020 is inside the affected range"
+        }
+      ],
+      "status": "PARTLY-IMPLEMENTED",
+      "implementedEvidence": "partly implemented on 2026-12-01 via TR-009 (note version 1)",
+      "ageDays": 50,
+      "slaDays": 90,
+      "breachDate": "2027-02-08",
+      "daysToBreach": 40,
+      "overdue": false,
+      "batch": "SAP_BASIS",
+      "action": "Complete the remaining manual/correction steps for note 9000008 in SID-003; confirm in the full note, then record evidence."
+    }
+  ],
+  "diff": [
+    {
+      "note": "9000001",
+      "change": "NEW",
+      "detail": "HotNews · BC-SEC-SSL · released 2026-12-08"
+    },
+    {
+      "note": "9000003",
+      "change": "NEW",
+      "detail": "Medium · FI-GL · released 2026-12-08"
+    },
+    {
+      "note": "9000004",
+      "change": "NEW",
+      "detail": "Low · BC-FES-GUI · released 2026-12-08"
+    },
+    {
+      "note": "9000005",
+      "change": "NEW",
+      "detail": "High · BC-SEC-GW · released 2026-10-13"
+    },
+    {
+      "note": "9000006",
+      "change": "UPDATED",
+      "detail": "version 1 -> 2; release date 2026-11-10 -> 2026-12-08"
+    },
+    {
+      "note": "9000007",
+      "change": "NEW",
+      "detail": "Medium · HR-PA · released 2026-12-08"
+    },
+    {
+      "note": "9000008",
+      "change": "NEW",
+      "detail": "Medium · BC-SEC · released 2026-11-10"
+    },
+    {
+      "note": "9000099",
+      "change": "REMOVED",
+      "detail": "in previous export, absent now — confirm withdrawn vs export gap"
+    }
+  ],
+  "sequencing": [
+    "Implement in DEV first, test, then QAS, then PRD — the worklist is sorted by risk (PRD exposure first), not implementation order.",
+    "Group notes by batch component into shared transports/change windows where your change process allows; kernel notes need a restart window.",
+    "Never auto-apply: every note is confirmed in the full SAP note and implemented under human change control."
+  ],
+  "sources": [
+    {
+      "name": "notes.csv",
+      "sha256": "e578ce6ce78ace551ca669785c046dde5b8b8ce3194252d0b6dab06e55feb68e",
+      "rows": 8
+    },
+    {
+      "name": "systems.csv",
+      "sha256": "02ed9911204331b6d7d676fe7ca44b9f894f33ea741f5a6a6c42de9b3c02b299",
+      "rows": 3
+    },
+    {
+      "name": "components.csv",
+      "sha256": "3f7c3921267f9985707b4d75ec206d7c856f48eaf80d2cd4dcea70d42a970889",
+      "rows": 12
+    },
+    {
+      "name": "implemented.csv",
+      "sha256": "c7d907195c5514968fe7a37082934c6da1d52fccf812135254a36dda07279783",
+      "rows": 9
+    },
+    {
+      "name": "config.json",
+      "sha256": "c1064f1e690694134d1bca49984a0d6edf4c79a9805061a464d90489e867f413",
+      "rows": 1
+    },
+    {
+      "name": "previous-notes.csv",
+      "sha256": "f042597a3118a3338113de687111c2937c3d7cd644e0a9781c1e08d8d91226f0",
+      "rows": 3
+    }
+  ],
+  "limits": [
+    "Metadata only: this tool never contains SAP Note body text or correction instructions. Confirm applicability, prerequisites and manual steps in the full note before acting.",
+    "Applicability is only as good as the exports: missing component/kernel levels yield UNKNOWN, never a guess.",
+    "The application-component mapping is a documented starter table, not SAP-authoritative; explicit affected components in the export always win.",
+    "Unofficial tool, not affiliated with SAP. It never connects to SAP systems or the SAP Support Portal and never applies notes."
+  ]
+}

@@ -1,0 +1,4 @@
+note,title,component,cvss,priority,releaseDate,noteType,cves,version,supersededBy,affectedComponent,releaseFrom,releaseTo,spFrom,spTo
+9000002,[FICTIONAL] Kernel memory handling fix,BC-CST-KRN,8.1,High,2026-11-10,kernel,,1,,KERNEL,793,793,0,80
+9000006,[FICTIONAL] Gateway check revised,BC-SEC-GW,7.5,High,2026-11-10,ABAP correction,,1,,SAP_BASIS,750,757,,
+9000099,[FICTIONAL] Withdrawn example,BC-SEC,4.0,Medium,2026-11-10,ABAP correction,,1,,SAP_BASIS,750,757,,

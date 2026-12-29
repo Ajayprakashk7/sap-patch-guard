@@ -1,0 +1,4 @@
+sid,environment,product,kernelRelease,kernelPatch,database,os,host
+D01,DEV,SAP S/4HANA 2023,793,100,HANA,Linux,dev-host-01
+Q01,QAS,SAP S/4HANA 2023,793,100,HANA,Linux,qas-host-01
+P01,PRD,SAP S/4HANA 2023,793,50,HANA,Linux,prd-host-01

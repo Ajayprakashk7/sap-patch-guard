@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAP Patch Guard — SLA-BREACHED</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem auto;max-width:1100px;padding:0 1rem;color:#1a1a1a}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.9rem}th,td{border:1px solid #ccc;padding:.4rem .5rem;text-align:left;vertical-align:top}
+tr.overdue{background:#fde8e8}.verdict{font-size:1.4rem;font-weight:700;color:#a50e0e}details{margin:.5rem 0}
+code{word-break:break-all}@media(prefers-color-scheme:dark){body{background:#141414;color:#eee}th,td{border-color:#444}tr.overdue{background:#4a1616}}</style>
+</head><body>
+<h1>SAP Patch Guard — evidence report</h1>
+<p class="verdict">Verdict: SLA-BREACHED</p>
+<p>As of 2026-12-30 · next Security Patch Day 2027-01-12 (13 days) ·
+8 notes × 3 systems = 24 assessments · applies 18 ·
+not applicable 5 · unknown 1 · closed 6 · open 6 ·
+partly 2 · update available 1 · superseded 3 · <strong>overdue 3</strong></p>
+<h2>Prioritised worklist (risk order — implement DEV → QAS → PRD)</h2>
+<table><tr><th>#</th><th>Priority</th><th>Note</th><th>System</th><th>Status</th><th>Ageing</th><th>Batch</th><th>Action</th></tr><tr class="overdue"><td>1</td><td>HotNews (9.8)</td><td>9000001 [FICTIONAL] TLS handshake hardening</td><td>SID-003 (PRD)</td><td>OPEN OVERDUE</td><td>22d old / SLA 14d · BREACHED 2026-12-22 (8d over)</td><td>SAP_BASIS</td><td>Implement note 9000001 in SID-003 via SNOTE under change control, DEV -&gt; QAS -&gt; PRD; confirm prerequisites in the full note.</td></tr><tr class="overdue"><td>2</td><td>High (8.1)</td><td>9000002 [FICTIONAL] Kernel memory handling fix</td><td>SID-003 (PRD)</td><td>OPEN OVERDUE</td><td>50d old / SLA 30d · BREACHED 2026-12-10 (20d over)</td><td>KERNEL</td><td>Plan a kernel patch for SID-003 to a fixed level under change control; confirm exact fixed patch in the full note.</td></tr><tr class="overdue"><td>3</td><td>High (7.5)</td><td>9000006 [FICTIONAL] Gateway check revised</td><td>SID-001 (DEV)</td><td>UPDATE-AVAILABLE OVERDUE</td><td>22d old / SLA 15d · BREACHED 2026-12-23 (7d over)</td><td>SAP_BASIS</td><td>Re-implement note 9000006 version 2 via SNOTE under change control (implemented version 1); retest DEV -&gt; QAS -&gt; PRD.</td></tr><tr><td>4</td><td>High (7.5)</td><td>9000006 [FICTIONAL] Gateway check revised</td><td>SID-002 (QAS)</td><td>OPEN</td><td>22d old / SLA 23d · breach 2026-12-31 (1d left)</td><td>SAP_BASIS</td><td>Implement note 9000006 in SID-002 via SNOTE under change control, DEV -&gt; QAS -&gt; PRD; confirm prerequisites in the full note.</td></tr><tr><td>5</td><td>High (7.5)</td><td>9000006 [FICTIONAL] Gateway check revised</td><td>SID-003 (PRD)</td><td>OPEN</td><td>22d old / SLA 30d · breach 2027-01-07 (8d left)</td><td>SAP_BASIS</td><td>Implement note 9000006 in SID-003 via SNOTE under change control, DEV -&gt; QAS -&gt; PRD; confirm prerequisites in the full note.</td></tr><tr><td>6</td><td>Medium (6.5)</td><td>9000008 [FICTIONAL] Manual profile parameter hardening</td><td>SID-003 (PRD)</td><td>PARTLY-IMPLEMENTED</td><td>50d old / SLA 90d · breach 2027-02-08 (40d left)</td><td>SAP_BASIS</td><td>Complete the remaining manual/correction steps for note 9000008 in SID-003; confirm in the full note, then record evidence.</td></tr><tr><td>7</td><td>Medium (5.4)</td><td>9000003 [FICTIONAL] FI posting authorisation check</td><td>SID-003 (PRD)</td><td>PARTLY-IMPLEMENTED</td><td>22d old / SLA 90d · breach 2027-03-08 (68d left)</td><td>SAP_FIN</td><td>Complete the remaining manual/correction steps for note 9000003 in SID-003; confirm in the full note, then record evidence.</td></tr><tr><td>8</td><td>Low (3.1)</td><td>9000004 [FICTIONAL] UI rendering sanitisation</td><td>SID-001 (DEV)</td><td>OPEN</td><td>22d old / SLA 90d · breach 2027-03-08 (68d left)</td><td>SAP_UI</td><td>Implement note 9000004 in SID-001 via SNOTE under change control, DEV -&gt; QAS -&gt; PRD; confirm prerequisites in the full note.</td></tr><tr><td>9</td><td>Low (3.1)</td><td>9000004 [FICTIONAL] UI rendering sanitisation</td><td>SID-002 (QAS)</td><td>OPEN</td><td>22d old / SLA 135d · breach 2027-04-22 (113d left)</td><td>SAP_UI</td><td>Implement note 9000004 in SID-002 via SNOTE under change control, DEV -&gt; QAS -&gt; PRD; confirm prerequisites in the full note.</td></tr><tr><td>10</td><td>Low (3.1)</td><td>9000004 [FICTIONAL] UI rendering sanitisation</td><td>SID-003 (PRD)</td><td>UNKNOWN</td><td>22d old</td><td>SAP_UI</td><td>Export the missing component/kernel level for this SID and re-run; do not assume either way.</td></tr></table>
+<h2>Patch Day diff vs previous export</h2><table><tr><th>Note</th><th>Change</th><th>Detail</th></tr><tr><td>9000001</td><td>NEW</td><td>HotNews · BC-SEC-SSL · released 2026-12-08</td></tr><tr><td>9000003</td><td>NEW</td><td>Medium · FI-GL · released 2026-12-08</td></tr><tr><td>9000004</td><td>NEW</td><td>Low · BC-FES-GUI · released 2026-12-08</td></tr><tr><td>9000005</td><td>NEW</td><td>High · BC-SEC-GW · released 2026-10-13</td></tr><tr><td>9000006</td><td>UPDATED</td><td>version 1 -&gt; 2; release date 2026-11-10 -&gt; 2026-12-08</td></tr><tr><td>9000007</td><td>NEW</td><td>Medium · HR-PA · released 2026-12-08</td></tr><tr><td>9000008</td><td>NEW</td><td>Medium · BC-SEC · released 2026-11-10</td></tr><tr><td>9000099</td><td>REMOVED</td><td>in previous export, absent now — confirm withdrawn vs export gap</td></tr></table>
+<h2>Sequencing</h2><ul><li>Implement in DEV first, test, then QAS, then PRD — the worklist is sorted by risk (PRD exposure first), not implementation order.</li><li>Group notes by batch component into shared transports/change windows where your change process allows; kernel notes need a restart window.</li><li>Never auto-apply: every note is confirmed in the full SAP note and implemented under human change control.</li></ul>
+<h2>Applicability proof chain (audit evidence)</h2>
+    <details><summary>Note 9000001 × SID-001 (DEV) — APPLIES / CLOSED</summary>
+    <p>HotNews · CVSS 9.8 · ABAP correction · CVE-2026-00000 · [FICTIONAL] TLS handshake hardening</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0010 is in the affected range. Implemented evidence: implemented on 2026-12-10 via TR-001 (note version 1). Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-001 SAP_BASIS release 757 SP/patch 0010</td><td>SAP_BASIS release 750..757 SP/patch 0..25</td><td>IN — release 757 SP/patch 0010 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000001 × SID-002 (QAS) — APPLIES / CLOSED</summary>
+    <p>HotNews · CVSS 9.8 · ABAP correction · CVE-2026-00000 · [FICTIONAL] TLS handshake hardening</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0008 is in the affected range. Implemented evidence: implemented on 2026-12-15 via TR-002 (note version 1). Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-002 SAP_BASIS release 757 SP/patch 0008</td><td>SAP_BASIS release 750..757 SP/patch 0..25</td><td>IN — release 757 SP/patch 0008 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000001 × SID-003 (PRD) — APPLIES / OPEN</summary>
+    <p>HotNews · CVSS 9.8 · ABAP correction · CVE-2026-00000 · [FICTIONAL] TLS handshake hardening</p>
+    <p>Reason: SAP_BASIS 756 SP/patch 0020 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 22d old / SLA 14d · BREACHED 2026-12-22 (8d over).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-003 SAP_BASIS release 756 SP/patch 0020</td><td>SAP_BASIS release 750..757 SP/patch 0..25</td><td>IN — release 756 SP/patch 0020 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000002 × SID-001 (DEV) — NOT-APPLICABLE / NOT-APPLICABLE</summary>
+    <p>High · CVSS 8.1 · kernel · [FICTIONAL] Kernel memory handling fix</p>
+    <p>Reason: installed component/release/SP is outside every affected range (see proof chain). Implemented evidence: no implemented record exported. Ageing: 50d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>KERNEL</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-001 KERNEL release 793 SP/patch 100</td><td>KERNEL release 793..793 SP/patch 0..80</td><td>OUT — SP/patch 100 is above affected-to 80 (fix already in SP)</td></tr>
+    </table></details>
+    <details><summary>Note 9000002 × SID-002 (QAS) — NOT-APPLICABLE / NOT-APPLICABLE</summary>
+    <p>High · CVSS 8.1 · kernel · [FICTIONAL] Kernel memory handling fix</p>
+    <p>Reason: installed component/release/SP is outside every affected range (see proof chain). Implemented evidence: no implemented record exported. Ageing: 50d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>KERNEL</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-002 KERNEL release 793 SP/patch 100</td><td>KERNEL release 793..793 SP/patch 0..80</td><td>OUT — SP/patch 100 is above affected-to 80 (fix already in SP)</td></tr>
+    </table></details>
+    <details><summary>Note 9000002 × SID-003 (PRD) — APPLIES / OPEN</summary>
+    <p>High · CVSS 8.1 · kernel · [FICTIONAL] Kernel memory handling fix</p>
+    <p>Reason: KERNEL 793 SP/patch 50 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 50d old / SLA 30d · BREACHED 2026-12-10 (20d over).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>KERNEL</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-003 KERNEL release 793 SP/patch 50</td><td>KERNEL release 793..793 SP/patch 0..80</td><td>IN — release 793 SP/patch 50 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000003 × SID-001 (DEV) — APPLIES / CLOSED</summary>
+    <p>Medium · CVSS 5.4 · ABAP correction · [FICTIONAL] FI posting authorisation check</p>
+    <p>Reason: SAP_FIN 757 SP/patch 0008 is in the affected range. Implemented evidence: implemented on 2026-12-12 via TR-003 (note version 1). Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component mapping</td><td>SID-001</td><td>FI-GL</td><td>application component FI-GL mapped via prefix FI -&gt; SAP_FIN</td></tr><tr><td>version range</td><td>SID-001 SAP_FIN release 757 SP/patch 0008</td><td>SAP_FIN release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0008 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000003 × SID-002 (QAS) — APPLIES / CLOSED</summary>
+    <p>Medium · CVSS 5.4 · ABAP correction · [FICTIONAL] FI posting authorisation check</p>
+    <p>Reason: SAP_FIN 757 SP/patch 0008 is in the affected range. Implemented evidence: implemented on 2026-12-16 via TR-004 (note version 1). Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component mapping</td><td>SID-002</td><td>FI-GL</td><td>application component FI-GL mapped via prefix FI -&gt; SAP_FIN</td></tr><tr><td>version range</td><td>SID-002 SAP_FIN release 757 SP/patch 0008</td><td>SAP_FIN release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0008 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000003 × SID-003 (PRD) — APPLIES / PARTLY-IMPLEMENTED</summary>
+    <p>Medium · CVSS 5.4 · ABAP correction · [FICTIONAL] FI posting authorisation check</p>
+    <p>Reason: SAP_FIN 756 SP/patch 0015 is in the affected range. Implemented evidence: partly implemented on 2026-12-20 via TR-005 (note version 1). Ageing: 22d old / SLA 90d · breach 2027-03-08 (68d left).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component mapping</td><td>SID-003</td><td>FI-GL</td><td>application component FI-GL mapped via prefix FI -&gt; SAP_FIN</td></tr><tr><td>version range</td><td>SID-003 SAP_FIN release 756 SP/patch 0015</td><td>SAP_FIN release 750..757 SP/patch …..…</td><td>IN — release 756 SP/patch 0015 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000004 × SID-001 (DEV) — APPLIES / OPEN</summary>
+    <p>Low · CVSS 3.1 · ABAP correction · [FICTIONAL] UI rendering sanitisation</p>
+    <p>Reason: SAP_UI 758 SP/patch 0005 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 22d old / SLA 90d · breach 2027-03-08 (68d left).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>SAP_UI</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-001 SAP_UI release 758 SP/patch 0005</td><td>SAP_UI release 754..758 SP/patch …..…</td><td>IN — release 758 SP/patch 0005 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000004 × SID-002 (QAS) — APPLIES / OPEN</summary>
+    <p>Low · CVSS 3.1 · ABAP correction · [FICTIONAL] UI rendering sanitisation</p>
+    <p>Reason: SAP_UI 758 SP/patch 0005 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 22d old / SLA 135d · breach 2027-04-22 (113d left).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>SAP_UI</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-002 SAP_UI release 758 SP/patch 0005</td><td>SAP_UI release 754..758 SP/patch …..…</td><td>IN — release 758 SP/patch 0005 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000004 × SID-003 (PRD) — UNKNOWN / UNKNOWN</summary>
+    <p>Low · CVSS 3.1 · ABAP correction · [FICTIONAL] UI rendering sanitisation</p>
+    <p>Reason: insufficient version evidence — export the missing component/kernel level; never guessed. Implemented evidence: no implemented record exported. Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>SAP_UI</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-003 SAP_UI release (empty) SP/patch 0003</td><td>SAP_UI release 754..758 SP/patch …..…</td><td>UNKNOWN — inventory release &quot;(empty)&quot; is missing/unparseable</td></tr>
+    </table></details>
+    <details><summary>Note 9000005 × SID-001 (DEV) — APPLIES / SUPERSEDED</summary>
+    <p>High · CVSS 7.5 · ABAP correction · [FICTIONAL] Superseded gateway check</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0010 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 78d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-001 SAP_BASIS release 757 SP/patch 0010</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0010 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000005 × SID-002 (QAS) — APPLIES / SUPERSEDED</summary>
+    <p>High · CVSS 7.5 · ABAP correction · [FICTIONAL] Superseded gateway check</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0008 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 78d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-002 SAP_BASIS release 757 SP/patch 0008</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0008 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000005 × SID-003 (PRD) — APPLIES / SUPERSEDED</summary>
+    <p>High · CVSS 7.5 · ABAP correction · [FICTIONAL] Superseded gateway check</p>
+    <p>Reason: SAP_BASIS 756 SP/patch 0020 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 78d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-003 SAP_BASIS release 756 SP/patch 0020</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 756 SP/patch 0020 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000006 × SID-001 (DEV) — APPLIES / UPDATE-AVAILABLE</summary>
+    <p>High · CVSS 7.5 · ABAP correction · [FICTIONAL] Gateway check revised</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0010 is in the affected range. Implemented evidence: implemented on 2026-12-11 via TR-006 (note version 1). Ageing: 22d old / SLA 15d · BREACHED 2026-12-23 (7d over).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-001 SAP_BASIS release 757 SP/patch 0010</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0010 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000006 × SID-002 (QAS) — APPLIES / OPEN</summary>
+    <p>High · CVSS 7.5 · ABAP correction · [FICTIONAL] Gateway check revised</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0008 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 22d old / SLA 23d · breach 2026-12-31 (1d left).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-002 SAP_BASIS release 757 SP/patch 0008</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0008 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000006 × SID-003 (PRD) — APPLIES / OPEN</summary>
+    <p>High · CVSS 7.5 · ABAP correction · [FICTIONAL] Gateway check revised</p>
+    <p>Reason: SAP_BASIS 756 SP/patch 0020 is in the affected range. Implemented evidence: no implemented record exported. Ageing: 22d old / SLA 30d · breach 2027-01-07 (8d left).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-003 SAP_BASIS release 756 SP/patch 0020</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 756 SP/patch 0020 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000007 × SID-001 (DEV) — NOT-APPLICABLE / NOT-APPLICABLE</summary>
+    <p>Medium · CVSS 6 · ABAP correction · [FICTIONAL] HR infotype check</p>
+    <p>Reason: installed component/release/SP is outside every affected range (see proof chain). Implemented evidence: no implemented record exported. Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>SAP_HR</td><td>explicit affected software component from note export</td></tr><tr><td>inventory presence</td><td>SID-001: SAP_HR not installed</td><td>SAP_HR release 604..608 SP/patch …..…</td><td>component absent from inventory</td></tr>
+    </table></details>
+    <details><summary>Note 9000007 × SID-002 (QAS) — NOT-APPLICABLE / NOT-APPLICABLE</summary>
+    <p>Medium · CVSS 6 · ABAP correction · [FICTIONAL] HR infotype check</p>
+    <p>Reason: installed component/release/SP is outside every affected range (see proof chain). Implemented evidence: no implemented record exported. Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>SAP_HR</td><td>explicit affected software component from note export</td></tr><tr><td>inventory presence</td><td>SID-002: SAP_HR not installed</td><td>SAP_HR release 604..608 SP/patch …..…</td><td>component absent from inventory</td></tr>
+    </table></details>
+    <details><summary>Note 9000007 × SID-003 (PRD) — NOT-APPLICABLE / NOT-APPLICABLE</summary>
+    <p>Medium · CVSS 6 · ABAP correction · [FICTIONAL] HR infotype check</p>
+    <p>Reason: installed component/release/SP is outside every affected range (see proof chain). Implemented evidence: no implemented record exported. Ageing: 22d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>SAP_HR</td><td>explicit affected software component from note export</td></tr><tr><td>inventory presence</td><td>SID-003: SAP_HR not installed</td><td>SAP_HR release 604..608 SP/patch …..…</td><td>component absent from inventory</td></tr>
+    </table></details>
+    <details><summary>Note 9000008 × SID-001 (DEV) — APPLIES / CLOSED</summary>
+    <p>Medium · CVSS 6.5 · manual · [FICTIONAL] Manual profile parameter hardening</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0010 is in the affected range. Implemented evidence: implemented on 2026-11-20 via TR-007 (note version 1). Ageing: 50d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-001</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-001 SAP_BASIS release 757 SP/patch 0010</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0010 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000008 × SID-002 (QAS) — APPLIES / CLOSED</summary>
+    <p>Medium · CVSS 6.5 · manual · [FICTIONAL] Manual profile parameter hardening</p>
+    <p>Reason: SAP_BASIS 757 SP/patch 0008 is in the affected range. Implemented evidence: implemented on 2026-11-25 via TR-008 (note version 1). Ageing: 50d old.</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-002</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-002 SAP_BASIS release 757 SP/patch 0008</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 757 SP/patch 0008 is inside the affected range</td></tr>
+    </table></details>
+    <details><summary>Note 9000008 × SID-003 (PRD) — APPLIES / PARTLY-IMPLEMENTED</summary>
+    <p>Medium · CVSS 6.5 · manual · [FICTIONAL] Manual profile parameter hardening</p>
+    <p>Reason: SAP_BASIS 756 SP/patch 0020 is in the affected range. Implemented evidence: partly implemented on 2026-12-01 via TR-009 (note version 1). Ageing: 50d old / SLA 90d · breach 2027-02-08 (40d left).</p>
+    <table><tr><th>Check</th><th>Inventory evidence</th><th>Affected range</th><th>Result</th></tr>
+    <tr><td>component source</td><td>SID-003</td><td>SAP_BASIS</td><td>explicit affected software component from note export</td></tr><tr><td>version range</td><td>SID-003 SAP_BASIS release 756 SP/patch 0020</td><td>SAP_BASIS release 750..757 SP/patch …..…</td><td>IN — release 756 SP/patch 0020 is inside the affected range</td></tr>
+    </table></details>
+<h2>Source files (SHA-256)</h2>
+<table><tr><th>File</th><th>Rows</th><th>SHA-256</th></tr><tr><td>notes.csv</td><td>8</td><td><code>e578ce6ce78ace551ca669785c046dde5b8b8ce3194252d0b6dab06e55feb68e</code></td></tr><tr><td>systems.csv</td><td>3</td><td><code>02ed9911204331b6d7d676fe7ca44b9f894f33ea741f5a6a6c42de9b3c02b299</code></td></tr><tr><td>components.csv</td><td>12</td><td><code>3f7c3921267f9985707b4d75ec206d7c856f48eaf80d2cd4dcea70d42a970889</code></td></tr><tr><td>implemented.csv</td><td>9</td><td><code>c7d907195c5514968fe7a37082934c6da1d52fccf812135254a36dda07279783</code></td></tr><tr><td>config.json</td><td>1</td><td><code>c1064f1e690694134d1bca49984a0d6edf4c79a9805061a464d90489e867f413</code></td></tr><tr><td>previous-notes.csv</td><td>3</td><td><code>f042597a3118a3338113de687111c2937c3d7cd644e0a9781c1e08d8d91226f0</code></td></tr></table>
+<h2>Limits</h2><ul><li>Metadata only: this tool never contains SAP Note body text or correction instructions. Confirm applicability, prerequisites and manual steps in the full note before acting.</li><li>Applicability is only as good as the exports: missing component/kernel levels yield UNKNOWN, never a guess.</li><li>The application-component mapping is a documented starter table, not SAP-authoritative; explicit affected components in the export always win.</li><li>Unofficial tool, not affiliated with SAP. It never connects to SAP systems or the SAP Support Portal and never applies notes.</li></ul>
+<p>Generated by sap-patch-guard 1.0.0. Metadata only — no SAP Note text.</p>
+</body></html>

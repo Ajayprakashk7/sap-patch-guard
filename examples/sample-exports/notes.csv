@@ -1,0 +1,9 @@
+note,title,component,cvss,priority,releaseDate,noteType,cves,version,supersededBy,affectedComponent,releaseFrom,releaseTo,spFrom,spTo
+9000001,[FICTIONAL] TLS handshake hardening,BC-SEC-SSL,9.8,HotNews,2026-12-08,ABAP correction,CVE-2026-00000,1,,SAP_BASIS,750,757,0,25
+9000002,[FICTIONAL] Kernel memory handling fix,BC-CST-KRN,8.1,High,2026-11-10,kernel,,1,,KERNEL,793,793,0,80
+9000003,[FICTIONAL] FI posting authorisation check,FI-GL,5.4,Medium,2026-12-08,ABAP correction,,1,,,750,757,,
+9000004,[FICTIONAL] UI rendering sanitisation,BC-FES-GUI,3.1,Low,2026-12-08,ABAP correction,,1,,SAP_UI,754,758,,
+9000005,[FICTIONAL] Superseded gateway check,BC-SEC-GW,7.5,High,2026-10-13,ABAP correction,,1,9000006,SAP_BASIS,750,757,,
+9000006,[FICTIONAL] Gateway check revised,BC-SEC-GW,7.5,High,2026-12-08,ABAP correction,,2,,SAP_BASIS,750,757,,
+9000007,[FICTIONAL] HR infotype check,HR-PA,6.0,Medium,2026-12-08,ABAP correction,,1,,SAP_HR,604,608,,
+9000008,[FICTIONAL] Manual profile parameter hardening,BC-SEC,6.5,Medium,2026-11-10,manual,,1,,SAP_BASIS,750,757,,
