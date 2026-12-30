@@ -39,3 +39,5 @@
     });
   }));
 })();
+
+(() => {const data={hot:['Fictional TLS handshake hardening','22 days old / 14-day SLA','08 DEC','22 DEC','OPEN · PRD · 8 days overdue'],kernel:['Fictional kernel memory handling fix','50 days old / 30-day SLA','10 NOV','10 DEC','OPEN · PRD · 20 days overdue'],gateway:['Fictional gateway check revised','22 days old / 15-day SLA','08 DEC','23 DEC','UPDATE-AVAILABLE · DEV · 7 days overdue']};const buttons=[...document.querySelectorAll('[data-patch]')];buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const a=data[b.dataset.patch];['patch-title','patch-age','patch-published','patch-breach','patch-status'].forEach((id,i)=>document.querySelector('#'+id).textContent=a[i]);}));})();
