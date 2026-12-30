@@ -1,8 +1,9 @@
 # sap-patch-guard
 
-![Actual report preview from the documented fictional example](assets/readme-banner.png)
+![sap-patch-guard](assets/readme-banner.png)
 
-*Rendered from the included fictional sample report, not a live customer landscape or operational approval.*
+[![CI](https://github.com/Ajayprakashk7/sap-patch-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Ajayprakashk7/sap-patch-guard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Offline **SAP Security Patch Day applicability, ageing and evidence tracker** for BASIS teams.
 
@@ -41,7 +42,7 @@ correction instructions — metadata only, supplied by you**.
   of SID/host/transport.
 - **Calendar**: next Security Patch Day (second Tuesday) and countdown in every report.
 
-## Quick start
+## Quick start (<60 seconds)
 
 Not yet published to npm — clone and run (Node ≥ 20, zero runtime dependencies):
 
@@ -122,6 +123,12 @@ console.log(analysis.verdict, analysis.summary.overdue);
 `skills/sap-patch-guard/SKILL.md` is a read-only runbook for AI agents: export,
 anonymise, analyse, present the worklist — with human change control and a hard
 never-auto-apply rule.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), or start with a
+[good first issue](https://github.com/Ajayprakashk7/sap-patch-guard/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — a component-mapping entry or a fixture is a
+good first contribution. Fictional data only; never commit real landscape exports.
 
 ## Licence
 
